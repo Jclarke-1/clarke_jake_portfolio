@@ -28,7 +28,9 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM projects');
     <link href="css/main.css" rel="stylesheet">
 </head>
 <body>
-    <header class="grid-con center-grid-con">
+    <div class="flair"> <img src="images/flair3.png" alt="cursor follower"></div>
+    <header>
+        <div class="grid-con center-grid-con">
         <nav id="main-nav" class="col-start-1 col-end-4 m-col-start-2 m-col-end-11 l-col-start-2 l-col-end-8">
             <button id="nav-button"></button>
             <div id="burger-con">
@@ -43,21 +45,22 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM projects');
         <div class="col-start-5 col-end-5 m-col-start-12 m-col-end-13 l-col-start-12 l-col-end-13">
             <img src="images/clarke_jake_logo.svg" alt="logo" id="brand_logo">
         </div>
+        </div>
     </header>
 
-    <section id="hero-section" class="box grid-con center-grid-con">
-        <div class="box col-span-full m-col-start-2 m-col-end-6 l-col-start-2 l-col-end-5" id="home">
-            <h1>Jake Clarke</h1>
+    <section id="hero-section" class="hero-box grid-con center-grid-con">
+        <div class="col-span-full m-col-start-2 m-col-end-6 l-col-start-2 l-col-end-5" id="home">
+            <h1 id="fullname">Jake Clarke</h1>
         </div>
       <div class="col-start-1 col-end-5 m-col-start-2 m-col-end-8 l-col-start-2 l-col-end-7">
-        <h2>Graphic, Web and Motion Designer</h2>
+        <h2 id="profession">Graphic, Web and Motion Designer</h2>
       </div>
         <div class="col-start-1 col-end-5 m-col-start-2 m-col-end-8 l-col-start-2 l-col-end-7">
-        <h3>Let's Build Something Great Together</h3>
+        <h3 id="slogan">Let's Build Something Great Together</h3>
       </div>
-        <div class="col-start-4 col-end-5 m-col-start-10 m-col-end-12 l-col-start-10 l-col-end-12">
-            <a href="https://profile.indeed.com/?hl=en_CA&co=CA&from=gnav-homepage"><img src="images/indeed-logo.svg" alt="indeed logo" class="logosvg indeed-link"></a>
-            <a href="https://github.com/Jclarke-1'"><img src="images/github-logo.svg" alt="github logo" class="logosvg git-link"></a>
+        <div class="col-start-4 col-end-5 m-col-start-10 m-col-end-12 l-col-start-10 l-col-end-12" id="contact-logos">
+            <a href="https://profile.indeed.com/?hl=en_CA&co=CA&from=gnav-homepage"><img src="images/white-indeed.png" alt="indeed logo" class="logosvg indeed-link"></a>
+            <a href="https://github.com/Jclarke-1'"><img src="images/white-github.png" alt="github logo" class="logosvg git-link"></a>
         </div>
     </section>
 
@@ -70,7 +73,9 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM projects');
   <div class="grid-con center-grid-con">
     <div class="player-con col-span-full m-col-start-2 m-col-end-12 l-col-start-2 l-col-end-12">
         <video controls preload="metadata">
-            <source src="video/clarke_jake_demo.mp4" type="video/mp4">
+            <source src="video/clarke_jake_demo-reel.mp4" type="video/mp4">
+             <source src="video/clarke_jake_demo-reel.ogv" type="video/ogv">
+              <source src="video/clarke_jake_demo-reel.webm" type="video/webm">
             <p>Uh Oh! Seems like your Browser does not support the HTML5 Video Tag! Please change browsers to view the video or update your Browser to a newer version.</p>
         </video>
     </div>
