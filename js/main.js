@@ -43,4 +43,37 @@ navLinks.forEach((link) => {
 });
 
 menuButton.addEventListener("click", menuDrop);
+
+
+// cursor follower 
+
+gsap.set(".flair", {
+    xPercent: -50,
+    yPercent: -50
+});
+
+let xTo = gsap.quickTo(".flair", "x", {
+    duration: 1, 
+    ease: "power3" })
+    let yTo = gsap.quickTo(".flair", "y", {
+        duration: 1,
+        ease: "power3"
+    })
+    visible = false;
+
+    window.addEventListener("mousemove", e => {
+        if (!visible) {
+            xTo(e.clientX, e.clientX);
+            yTo(e.clientY, e.clientY);
+            visible = true;
+            gsap.to(".flair", {
+                opacity: 1,
+                duration: 0.6,
+                overwrite: "auto"
+            });
+        } else {
+            xTo(e.clientX);
+            yTo(e.clientY);
+        }
+    })
 })();
