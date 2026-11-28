@@ -1,0 +1,49 @@
+@use '../abstracts' as a;
+
+#website-page {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 20px 20px;
+}
+
+
+.subheading {
+    background-color: a.$tetiary-color;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.parabox {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.process {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.results-img {
+    margin-top: 60px;
+}
+
+p a {
+    text-decoration: none;
+    color: a.$accent-color;
+    font-weight: 600;
+}
+
+#repolink {
+    margin-bottom: 60px;
+}
+
+section .introduction, .overview, .challenge, .research, .process, .highlights, .results, .reflection {
+    margin-bottom: 50px;
+}
+
+ @media screen and (min-width: 768px) {
+    .project-img {
+       margin-left: 100px;
+    }
+ }
